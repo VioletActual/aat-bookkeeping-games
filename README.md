@@ -4,8 +4,8 @@ A lightweight **Moodle** plugin with two browser-based practice activities for *
 
 ## The two activities
 
-- **Debit or Credit** — a transaction appears, the learner chooses which account to debit and which to credit. Instant plain-English feedback, points, streaks and a personal best. Fast, active recall for the single most-examined Level 2 skill.
-- **Balance It** — unlimited T-account balancing practice, generated in the browser. No download, no Excel, no macros, works on a phone.
+- **Debit or Credit** - a transaction appears, the learner chooses which account to debit and which to credit. Instant plain-English feedback, points, streaks and a personal best. Fast, active recall for the single most-examined Level 2 skill.
+- **Balance It** - unlimited T-account balancing practice, generated in the browser. No download, no Excel, no macros, works on a phone.
 
 ## Why I built these
 
