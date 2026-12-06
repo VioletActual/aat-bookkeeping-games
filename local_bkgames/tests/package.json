@@ -1,0 +1,11 @@
+{
+  "name": "bkgames-tests",
+  "version": "1.0.0",
+  "description": "Automated tests for the Bookkeeping Practice Games Moodle plugin.",
+  "scripts": {
+    "test": "node games.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}
